@@ -1,0 +1,36 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Dataset
+data/datasets/
+
+# Videos and images
+data/videos/*
+data/images/*
+
+# Training outputs and model weights
+training/runs/
+*.pt
+*.pth
+*.onnx
+
+# Generated outputs
+outputs/videos/*
+outputs/reports/*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
